@@ -1,7 +1,7 @@
 'use strict'
 
 async function getDatabaseVersion() {
-    await fetch(`http://127.0.0.1:5000/version`)
+    await fetch(`${window.location.origin}/${window.location.pathname}/version`)
         .then(res => res.json())
         .then((data) => new DisplayDatabaseVersion(data))
         .catch(err => { throw err });
@@ -13,7 +13,7 @@ async function lookupTaxid(inputTaxid) {
         return new TaxidResult({})
     }
 
-    await fetch(`http://127.0.0.1:5000/taxid?id=${inputTaxid}`)
+    await fetch(`${window.location.origin}/${window.location.pathname}/taxid?id=${inputTaxid}`)
         .then(res => res.json())
         .then((data) => new TaxidResult(data))
         .catch(err => { throw err });
@@ -26,7 +26,7 @@ async function getParents(inputTaxid) {
         return new ParentsResult({})
     }
 
-    await fetch(`http://127.0.0.1:5000/parents?id=${inputTaxid}`)
+    await fetch(`${window.location.origin}/${window.location.pathname}/parents?id=${inputTaxid}`)
         .then(res => res.json())
         .then((data) => new ParentsResult(data))
         .catch(err => { throw err });
