@@ -1,0 +1,100 @@
+html {
+    font-family: monospace;
+}
+
+h3 {
+    margin: 0;
+}
+
+body {
+    max-width: 700px;
+    margin: 0 auto;
+    background-color: #bdedff;
+    background-image: linear-gradient(to right, #aed9ff, #ffebc6);
+}
+
+#taxidInput {
+    padding: 10px;
+    margin-top: 10px;
+    margin-bottom: 10px;
+    max-width: 200px;
+    border: 1px solid #999999;
+}
+
+#taxidResult {
+    padding: 10px;
+    margin-top: 10px;
+    margin-bottom: 10px;
+    min-height: 50px;
+    border: 1px solid #999999;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: flex-start;
+    flex-wrap: wrap;
+}
+
+#taxidResult .tag {
+    border: 1px solid #999999;
+    margin: 3px;
+    padding: 5px;
+    border-radius: 3px;
+}
+
+.card {
+    display: flex;
+    flex-direction: column;
+    padding: 20px;
+    border: 1px solid #999999;
+    border-radius: 10px;
+    margin: 10px;
+    box-shadow: 0px 0px 5px rgba(0, 0, 0, 0.178);
+    background: #ffffffdb;
+}
+
+#parentsResult {
+    display: grid;
+    justify-items: start;
+    align-content: center;
+    justify-content: start;
+    overflow-x: auto;
+    white-space: nowrap;
+}
+
+#parentsResult .parentRank {
+    grid-column-start: 1;
+    grid-column-end: 2;
+    margin-right: 20px;
+}
+
+#parentsResult .tag {
+    grid-column-start: 2;
+    grid-column-end: 3;
+}
+
+#parentsResult .tag span.taxid {
+    color: grey;
+}
+
+#exampleTaxa button {
+    border-radius: 5px;
+    margin: 2px;
+    border: 1px solid lightgray;
+    padding: 5px;
+    background: #f1f1f1;
+}
+
+#exampleTaxa button:hover {
+    background: lightgray;
+}
+
+#exampleTaxa button:active {
+    background: grey;
+}
+
+.decorationCircle {
+    border: 2px solid white;
+    border-radius: 100%;
+    position: fixed;
+    z-index: -1;
+}
