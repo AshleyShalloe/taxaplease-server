@@ -13,8 +13,8 @@ A CLI utility and importable python module for wrangling NCBI taxids.
 App isn't fully packaged yet so...
 
 ```bash
-git clone git@github.com:AshleyShalloe/taxaplease-server.git
-cd taxaplease-server/src/taxaplease_sever
+git clone https://github.com/AshleyShalloe/taxaplease-server.git
+cd taxaplease-server/src/taxaplease_server
 flask run
 ```
 
